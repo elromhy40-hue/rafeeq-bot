@@ -1,0 +1,1 @@
+# رفيق - Rafeeq Bot\n\nبوت تيليجرام شخصي.\n\n## التشغيل على Render\n1. ارفع الملفات دي على GitHub\n2. في Render اختار Public Git Repository وحط لينك الريبو\n3. في Environment Variables حط TELEGRAM_TOKEN = التوكن بتاعك\n4. Deploy\n
